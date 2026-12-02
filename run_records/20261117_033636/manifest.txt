@@ -1,0 +1,51 @@
+run_folder=20261117_033636
+start_time=20261117_033636
+command_line=/home/pi/mixr1_modern_backend/mixr1_daemon
+build=Nov 17 2026 03:32:49
+host=mixr1
+kp=0.9845
+ki=25.92
+feedback_alpha=0.15
+estimator=cet_aligned
+encoder_cpr=1024
+encoder_direction=-1
+rpm_sample_window_us=20000
+rpm_alpha_display=0.15
+loop_delay_us=10000
+pwm_frequency_hz=20000
+power_limit_w=90
+power_limit_aim=0.9
+power_trip_readings=3
+pwm_slew_pct_s=200
+stall_pwm_pct=25
+stall_rpm=20
+stall_time_s=1.5
+heartbeat_timeout_ms=2000
+tcp_port=5000
+impeller_0=96 MM, knob limit 1400 rpm
+impeller_1=174 MM, knob limit 350 rpm
+torque_port=/dev/ttyUSB0
+torque_baud=9600
+torque_slave=1
+torque_reg=0
+torque_regcount=2
+torque_format=int32
+torque_word_order=big
+torque_scale=0.001
+torque_stop_bits=1
+trace_gpio=off
+trace_io=off
+debug_motor=off
+water_temp_c=not given (use --water-temp=C)
+end_time=20261117_034328
+telemetry_rows=0
+
+=== LATENCY AND INTEGRITY SUMMARY (measured by the daemon during this run) ===
+duration 412.6 s, control loops 0, nominal period 10.0 ms
+torque amplifier (RS485 Modbus): no request made in this run
+    loops with no torque value (NaN: no sensor or dropout): 0 of 0
+power meter (I2C): no request made in this run
+dashboard socket: 0 packets sent, 0 not sent (client absent, slow or disconnected)
+recorder cost to the control thread (one row): median nan us, p99 nan us, max 0 us
+recorder: 0 rows made, 0 queued for the file, none lost
+Hardware level (encoder edges, driver writes, torque request latency) is measured by --trace-gpio and --trace-io, not here.
